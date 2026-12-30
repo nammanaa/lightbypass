@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "light-bypass",
+  "version": "${version}",
+  "name": "Light Bypass",
+  "description": "Meteor Client addon that lights up areas below a chosen height.",
+  "environment": "client",
+  "entrypoints": { "meteor": ["dev.lightbypass.LightBypassAddon"] },
+  "mixins": ["lightbypass.mixins.json", "lightbypass-sodium.mixins.json"],
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*"
+  }
+}

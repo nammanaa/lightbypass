@@ -1,0 +1,8 @@
+{
+  "required": false,
+  "package": "dev.lightbypass.mixin",
+  "plugin": "dev.lightbypass.SodiumPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SodiumLightMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
